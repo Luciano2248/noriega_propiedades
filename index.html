@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Noriega Propiedades - Inmobiliaria en Tandil. Venta y alquiler de propiedades en Tandil, Provincia de Buenos Aires.">
+<title>Noriega Propiedades - Inmobiliaria en Tandil</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+--navy:#0B2545;--navy-l:#1a3a6b;--blue:#1E5F8F;
+--gold:#C8A900;--gold-l:#f0d060;
+--white:#fff;--off:#F8F9FA;--gl:#E5E7EB;--gray:#9CA3AF;
+--text:#1F2937;--textl:#6B7280;
+--sh:0 4px 20px rgba(0,0,0,.1);--shh:0 8px 40px rgba(0,0,0,.18);
+--r:12px;--tr:all .3s ease}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);line-height:1.6}
+
+/* TOPBAR */
+.topbar{background:var(--navy);color:rgba(255,255,255,.85);padding:8px 0;font-size:.82rem}
+.ti{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.topbar a{color:rgba(255,255,255,.85);text-decoration:none;transition:var(--tr)}
+.topbar a:hover{color:var(--gold)}
+.tc{display:flex;gap:20px;flex-wrap:wrap}
+.tc span{display:flex;align-items:center;gap:6px}
+.ts{display:flex;gap:10px}
+.ts a{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;font-size:.75rem;transition:var(--tr)}
+.ts a:hover{background:var(--gold);color:var(--navy)}
+
+/* NAV */
+nav{background:var(--white);box-shadow:0 2px 12px rgba(0,0,0,.08);position:sticky;top:0;z-index:1000}
+.ni{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:72px}
+.lw{display:flex;align-items:center;gap:12px;text-decoration:none}
+.lw img{height:56px;width:auto;object-fit:contain}
+.ln{display:flex;flex-direction:column}
+.ln-n{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--navy);font-weight:700;line-height:1.2}
+.ln-s{font-size:.72rem;color:var(--textl);letter-spacing:2px;text-transform:uppercase}
+.nl{display:flex;gap:32px;list-style:none}
+.nl a{text-decoration:none;color:var(--text);font-weight:500;font-size:.92rem;transition:var(--tr);position:relative;padding-bottom:4px}
+.nl a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--gold);transition:var(--tr)}
+.nl a:hover{color:var(--navy)}
+.nl a:hover::after{width:100%}
+.ncta{background:var(--gold)!important;color:var(--navy)!important;padding:10px 22px;border-radius:6px;font-weight:600!important}
+.ncta:hover{background:var(--navy)!important;color:var(--white)!important}
+.ncta::after{display:none!important}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.ham span{width:24px;height:2px;background:var(--navy);transition:var(--tr);border-radius:2px}
+
+/* HERO */
+.hero{position:relative;height:88vh;min-height:520px;overflow:hidden;display:flex;align-items:center}
+.hbg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&auto=format&fit=crop') center/cover no-repeat}
+.hbg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(11,37,69,.82) 0%,rgba(11,37,69,.55) 60%,rgba(0,0,0,.3) 100%)}
+.hc{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:0 20px;color:var(--white)}
+.hbadge{display:inline-block;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:4px;margin-bottom:20px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.8rem);font-weight:700;line-height:1.18;margin-bottom:16px;max-width:640px}
+.hero p{font-size:1.1rem;opacity:.9;max-width:480px;margin-bottom:36px;line-height:1.7}
+.hbtns{display:flex;gap:16px;flex-wrap:wrap}
+.bp{background:var(--gold);color:var(--navy);padding:14px 32px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.95rem;transition:var(--tr)}
+.bp:hover{background:#e8c300;transform:translateY(-2px);box-shadow:0 6px 24px rgba(200,169,0,.4)}
+.bo{background:transparent;color:var(--white);padding:14px 32px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem;border:2px solid rgba(255,255,255,.6);transition:var(--tr)}
+.bo:hover{background:rgba(255,255,255,.15);border-color:var(--white)}
+.hst{position:absolute;bottom:0;left:0;right:0;z-index:2;background:rgba(255,255,255,.96);backdrop-filter:blur(8px)}
+.hsi{max-width:1200px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:repeat(4,1fr)}
+.si{padding:22px 20px;text-align:center;border-right:1px solid var(--gl)}
+.si:last-child{border-right:none}
+.sn{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--navy);line-height:1}
+.sl{font-size:.8rem;color:var(--textl);margin-top:4px}
+
+/* SECTIONS */
+section{padding:80px 0}
+.si2{max-width:1200px;margin:0 auto;padding:0 20px}
+.sh{text-align:center;margin-bottom:52px}
+.sb{display:inline-block;color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px}
+.st{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.6rem);color:var(--navy);font-weight:700;line-height:1.25;margin-bottom:14px}
+.ss{color:var(--textl);font-size:1rem;max-width:520px;margin:0 auto;line-height:1.7}
+.dv{width:50px;height:3px;background:var(--gold);margin:16px auto 0;border-radius:2px}
+
+/* FILTERS */
+.ftabs{display:flex;gap:10px;justify-content:center;margin-bottom:44px;flex-wrap:wrap}
+.ftab{padding:10px 26px;border-radius:50px;border:2px solid var(--gl);background:var(--white);color:var(--textl);font-weight:600;font-size:.88rem;cursor:pointer;transition:var(--tr)}
+.ftab:hover{border-color:var(--navy);color:var(--navy)}
+.ftab.active{background:var(--navy);border-color:var(--navy);color:var(--white)}
+
+/* PROPERTY CARDS */
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:28px}
+.pc{background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);transition:var(--tr);border:1px solid var(--gl)}
+.pc:hover{transform:translateY(-6px);box-shadow:var(--shh)}
+.pc.hidden{display:none}
+.piw{position:relative;height:220px;overflow:hidden}
+.piw img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.pc:hover .piw img{transform:scale(1.06)}
+.pbadge{position:absolute;top:14px;left:14px;padding:5px 14px;border-radius:4px;font-size:.75rem;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.bv{background:var(--navy);color:var(--white)}
+.bd{background:#7B2D8B;color:var(--white)}
+.bl{background:#2d8B57;color:var(--white)}
+.ppt{position:absolute;bottom:0;right:0;background:var(--gold);color:var(--navy);padding:8px 16px;font-weight:700;font-size:1.05rem;border-radius:var(--r) 0 0 0}
+.pb{padding:20px}
+.pty{font-size:.75rem;color:var(--textl);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px;font-weight:600}
+.ptit{font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--navy);font-weight:700;margin-bottom:8px;line-height:1.3}
+.pad{font-size:.85rem;color:var(--textl);display:flex;align-items:center;gap:6px;margin-bottom:14px}
+.pdesc{font-size:.87rem;color:var(--textl);line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pf{display:flex;gap:16px;flex-wrap:wrap;padding:14px 0;border-top:1px solid var(--gl);margin-top:4px}
+.pfi{display:flex;align-items:center;gap:6px;font-size:.82rem;color:var(--textl);font-weight:500}
+.pfi i{color:var(--navy);font-size:.9rem}
+.pfoot{display:flex;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--gl)}
+.bcq{flex:1;background:var(--navy);color:var(--white);border:none;padding:11px;border-radius:8px;font-size:.88rem;font-weight:600;cursor:pointer;transition:var(--tr);text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;gap:6px}
+.bcq:hover{background:var(--gold);color:var(--navy)}
+.bw{background:#25D366;color:var(--white);border:none;padding:11px 14px;border-radius:8px;font-size:1rem;cursor:pointer;transition:var(--tr);text-decoration:none;display:flex;align-items:center;justify-content:center}
+.bw:hover{background:#20b858}
+
+/* ABOUT */
+.about{background:var(--off)}
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.aiw{position:relative}
+.aiw img{width:100%;border-radius:var(--r);box-shadow:var(--sh)}
+.abf{position:absolute;bottom:-24px;right:-24px;background:var(--gold);color:var(--navy);padding:20px 24px;border-radius:var(--r);text-align:center;box-shadow:var(--sh)}
+.abf .num{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:700;line-height:1}
+.abf .txt{font-size:.78rem;font-weight:600;margin-top:4px;line-height:1.3;max-width:90px}
+.at .sh{text-align:left;margin-bottom:24px}
+.at .sh .dv{margin:16px 0 0}
+.afs{margin-top:28px;display:flex;flex-direction:column;gap:18px}
+.af{display:flex;gap:16px;align-items:flex-start}
+.afi{min-width:44px;height:44px;background:var(--navy);color:var(--gold);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.aft h4{font-size:.95rem;font-weight:700;color:var(--navy);margin-bottom:2px}
+.aft p{font-size:.85rem;color:var(--textl);line-height:1.6}
+
+/* CONTACT */
+.contact{background:var(--navy);color:var(--white)}
+.contact .st{color:var(--white)}
+.contact .ss{color:rgba(255,255,255,.7)}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:50px}
+.ci{display:flex;flex-direction:column;gap:28px}
+.cit{display:flex;gap:18px;align-items:flex-start}
+.cion{min-width:50px;height:50px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:var(--gold)}
+.cit h4{font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:5px;font-weight:600}
+.cit a,.cit p{color:rgba(255,255,255,.85);font-size:.95rem;text-decoration:none;transition:var(--tr)}
+.cit a:hover{color:var(--gold)}
+.sl2{display:flex;gap:12px;margin-top:8px}
+.sl2 a{width:42px;height:42px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--white);text-decoration:none;font-size:1rem;transition:var(--tr)}
+.sl2 a:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.cf{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:32px}
+.cf h3{font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:22px}
+.fg{margin-bottom:16px}
+.fg label{display:block;font-size:.82rem;color:rgba(255,255,255,.7);margin-bottom:6px;font-weight:500}
+.fg input,.fg textarea,.fg select{width:100%;padding:12px 16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:8px;color:var(--white);font-size:.92rem;font-family:inherit;transition:var(--tr);outline:none}
+.fg input::placeholder,.fg textarea::placeholder{color:rgba(255,255,255,.35)}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--gold);background:rgba(255,255,255,.12)}
+.fg select option{background:var(--navy)}
+.fg textarea{height:100px;resize:vertical}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bsub{width:100%;background:var(--gold);color:var(--navy);border:none;padding:14px;border-radius:8px;font-size:.95rem;font-weight:700;cursor:pointer;transition:var(--tr);display:flex;align-items:center;justify-content:center;gap:8px;margin-top:6px}
+.bsub:hover{background:#e8c300;transform:translateY(-2px)}
+
+/* FOOTER */
+footer{background:#06182e;color:rgba(255,255,255,.6);padding:28px 0;font-size:.85rem}
+.fi{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.fi a{color:rgba(255,255,255,.6);text-decoration:none;transition:var(--tr)}
+.fi a:hover{color:var(--gold)}
+
+/* WHATSAPP FLOAT */
+.wf{position:fixed;bottom:28px;right:28px;background:#25D366;color:var(--white);width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;text-decoration:none;z-index:9999;transition:var(--tr);animation:pulse 2.5s infinite}
+.wf:hover{transform:scale(1.12)}
+@keyframes pulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.4)}50%{box-shadow:0 4px 30px rgba(37,211,102,.7),0 0 0 8px rgba(37,211,102,.15)}}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.ag,.cg{grid-template-columns:1fr}
+.aiw{display:none}
+.hsi{grid-template-columns:repeat(2,1fr)}
+.si:nth-child(2){border-right:none}
+.si:nth-child(3),.si:nth-child(4){border-top:1px solid var(--gl)}
+.si:nth-child(4){border-right:none}}
+@media(max-width:768px){
+.nl{display:none}
+.ham{display:flex}
+.nl.open{display:flex;flex-direction:column;position:absolute;top:72px;left:0;right:0;background:var(--white);padding:20px;box-shadow:var(--sh);gap:16px;z-index:999}
+.tc{display:none}
+.fr{grid-template-columns:1fr}
+.pg{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="ti">
+    <div class="tc">
+      <span><i class="fa-solid fa-location-dot"></i> Constitución 636, Tandil</span>
+      <span><a href="tel:+5492976230342"><i class="fa-solid fa-phone"></i> 297 623-0342</a></span>
+      <span><a href="mailto:noriegamateo213@gmail.com"><i class="fa-solid fa-envelope"></i> noriegamateo213@gmail.com</a></span>
+    </div>
+    <div class="ts">
+      <a href="https://wa.me/5492976230342" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://instagram.com/noriega.inmobiliaria" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.facebook.com/people/Fabio-Noriega-Propiedades" target="_blank" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="ni">
+    <a href="#inicio" class="lw">
+      <img src="logo.jpg" alt="Noriega Propiedades" onerror="this.style.display='none'">
+      <div class="ln">
+        <span class="ln-n">Noriega</span>
+        <span class="ln-s">Propiedades</span>
+      </div>
+    </a>
+    <ul class="nl" id="navLinks">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#propiedades">Propiedades</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#contacto" class="ncta">Contacto</a></li>
+    </ul>
+    <div class="ham" id="ham" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <div class="hbg"></div>
+  <div class="hc">
+    <div class="hbadge">Tandil, Buenos Aires</div>
+    <h1>Tu próxima propiedad te espera en Tandil</h1>
+    <p>Más de 10 años asesorando familias en la compra, venta y alquiler de propiedades en Tandil y la región serrana.</p>
+    <div class="hbtns">
+      <a href="#propiedades" class="bp">Ver Propiedades</a>
+      <a href="https://wa.me/5492976230342?text=Hola%20Noriega%20Propiedades%2C%20me%20interesa%20recibir%20informaci%C3%B3n." target="_blank" class="bo"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </div>
+  <div class="hst">
+    <div class="hsi">
+      <div class="si"><div class="sn">+60</div><div class="sl">Propiedades en cartera</div></div>
+      <div class="si"><div class="sn">10+</div><div class="sl">Años de experiencia</div></div>
+      <div class="si"><div class="sn">100%</div><div class="sl">Atención personalizada</div></div>
+      <div class="si"><div class="sn">Tandil</div><div class="sl">Buenos Aires, Argentina</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROPIEDADES -->
+<section id="propiedades">
+  <div class="si2">
+    <div class="sh">
+      <div class="sb">Listados activos</div>
+      <h2 class="st">Propiedades en Venta</h2>
+      <p class="ss">Encontrá tu hogar ideal entre nuestras propiedades seleccionadas en Tandil.</p>
+      <div class="dv"></div>
+    </div>
+    <div class="ftabs">
+      <button class="ftab active" onclick="filterProps('all',this)">Todas</button>
+      <button class="ftab" onclick="filterProps('casa',this)">Casas</button>
+      <button class="ftab" onclick="filterProps('depto',this)">Departamentos</button>
+      <button class="ftab" onclick="filterProps('lote',this)">Lotes</button>
+    </div>
+    <div class="pg">
+
+      <!-- 1: Saavedra 670 -->
+      <div class="pc" data-type="casa">
+        <div class="piw">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&auto=format&fit=crop" alt="Casa Saavedra 670">
+          <span class="pbadge bv">Venta</span>
+          <span class="ppt">USD 140.000</span>
+        </div>
+        <div class="pb">
+          <div class="pty">Casa</div>
+          <h3 class="ptit">Casa con Piscina y Quincho</h3>
+          <p class="pad"><i class="fa-solid fa-location-dot"></i> Saavedra 670, Tandil</p>
+          <p class="pdesc">5 dormitorios, 3 baños, cocina comedor, living amplio, quincho y patio con piscina. Lote 10×35 m. Ideal para familia numerosa.</p>
+          <div class="pf">
+            <span class="pfi"><i class="fa-solid fa-bed"></i> 5 dorm.</span>
+            <span class="pfi"><i class="fa-solid fa-bath"></i> 3 baños</span>
+            <span class="pfi"><i class="fa-solid fa-ruler-combined"></i> 350 m²</span>
+            <span class="pfi"><i class="fa-solid fa-water-ladder"></i> Piscina</span>
+          </div>
+          <div class="pfoot">
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20Saavedra%20670%20%28USD%20140.000%29.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bcq" target="_blank"><i class="fa-solid fa-comment"></i> Consultar</a>
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20Saavedra%20670%20%28USD%20140.000%29.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bw" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2: John Lennon 170 / Uncas -->
+      <div class="pc" data-type="casa">
+        <div class="piw">
+          <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=600&auto=format&fit=crop" alt="Casa Uncas">
+          <span class="pbadge bv">Venta</span>
+          <span class="ppt">USD 205.000</span>
+        </div>
+        <div class="pb">
+          <div class="pty">Casa</div>
+          <h3 class="ptit">Casa Moderna en Uncas</h3>
+          <p class="pad"><i class="fa-solid fa-location-dot"></i> John Lennon 170, Uncas, Tandil</p>
+          <p class="pdesc">169 m² cubiertos. Suite principal con baño en suite y vestidor, oficina, playroom (4° dorm. opcional), 2 baños completos, lavadero. Lote 10×25 m.</p>
+          <div class="pf">
+            <span class="pfi"><i class="fa-solid fa-bed"></i> 3 dorm.</span>
+            <span class="pfi"><i class="fa-solid fa-bath"></i> 2 baños</span>
+            <span class="pfi"><i class="fa-solid fa-ruler-combined"></i> 169 m²</span>
+            <span class="pfi"><i class="fa-solid fa-car"></i> Garaje</span>
+          </div>
+          <div class="pfoot">
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20John%20Lennon%20170%2C%20Uncas%20%28USD%20205.000%29.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bcq" target="_blank"><i class="fa-solid fa-comment"></i> Consultar</a>
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20John%20Lennon%20170%2C%20Uncas%20%28USD%20205.000%29.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bw" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3: Lavalle 700 -->
+      <div class="pc" data-type="casa">
+        <div class="piw">
+          <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600&auto=format&fit=crop" alt="Casa Lavalle 700">
+          <span class="pbadge bv">Venta</span>
+        </div>
+        <div class="pb">
+          <div class="pty">Casa</div>
+          <h3 class="ptit">Casa en Villa Italia con Jacuzzi</h3>
+          <p class="pad"><i class="fa-solid fa-location-dot"></i> Lavalle al 700, Villa Italia, Tandil</p>
+          <p class="pdesc">4 dormitorios, 2 baños completos (uno con jacuzzi), cocina-comedor amplia, living, quincho y cochera para 3 vehículos. Inmejorable ubicación.</p>
+          <div class="pf">
+            <span class="pfi"><i class="fa-solid fa-bed"></i> 4 dorm.</span>
+            <span class="pfi"><i class="fa-solid fa-bath"></i> 2 baños</span>
+            <span class="pfi"><i class="fa-solid fa-car"></i> 3 cocheras</span>
+            <span class="pfi"><i class="fa-solid fa-fire"></i> Quincho</span>
+          </div>
+          <div class="pfoot">
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20Lavalle%20al%20700%2C%20Villa%20Italia.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bcq" target="_blank"><i class="fa-solid fa-comment"></i> Consultar</a>
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20Lavalle%20al%20700%2C%20Villa%20Italia.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bw" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4: Costa Rica 400 -->
+      <div class="pc" data-type="casa">
+        <div class="piw">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&auto=format&fit=crop" alt="Casa Costa Rica 400">
+          <span class="pbadge bv">Venta</span>
+        </div>
+        <div class="pb">
+          <div class="pty">Casa</div>
+          <h3 class="ptit">Casa de Excelente Calidad</h3>
+          <p class="pad"><i class="fa-solid fa-location-dot"></i> Costa Rica 400, Tandil</p>
+          <p class="pdesc">Construcción de excelente calidad con 3 dormitorios en planta alta. Lote de 13×30 m (390 m²). Diseño moderno y funcional.</p>
+          <div class="pf">
+            <span class="pfi"><i class="fa-solid fa-bed"></i> 3 dorm.</span>
+            <span class="pfi"><i class="fa-solid fa-ruler-combined"></i> 390 m² lote</span>
+          </div>
+          <div class="pfoot">
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20Costa%20Rica%20400.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bcq" target="_blank"><i class="fa-solid fa-comment"></i> Consultar</a>
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20Costa%20Rica%20400.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bw" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5: Lamadrid 500 -->
+      <div class="pc" data-type="casa">
+        <div class="piw">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop" alt="Casa Lamadrid 500">
+          <span class="pbadge bv">Venta</span>
+        </div>
+        <div class="pb">
+          <div class="pty">Casa</div>
+          <h3 class="ptit">Casa en Lamadrid al 500</h3>
+          <p class="pad"><i class="fa-solid fa-location-dot"></i> Lamadrid al 500, Tandil</p>
+          <p class="pdesc">Casa en venta en excelente ubicación. Consultá con nuestros asesores para conocer todos los detalles y coordinar una visita.</p>
+          <div class="pf">
+            <span class="pfi"><i class="fa-solid fa-house"></i> Casa en venta</span>
+          </div>
+          <div class="pfoot">
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20Lamadrid%20al%20500.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bcq" target="_blank"><i class="fa-solid fa-comment"></i> Consultar</a>
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20Lamadrid%20al%20500.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bw" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6: Necochea -->
+      <div class="pc" data-type="casa">
+        <div class="piw">
+          <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=600&auto=format&fit=crop" alt="Casa Necochea">
+          <span class="pbadge bv">Venta</span>
+        </div>
+        <div class="pb">
+          <div class="pty">Casa</div>
+          <h3 class="ptit">Casa en calle Necochea</h3>
+          <p class="pad"><i class="fa-solid fa-location-dot"></i> Necochea, Tandil</p>
+          <p class="pdesc">Casa en venta en calle Necochea. Consultá con nuestros asesores para coordinar una visita y conocer todos los detalles.</p>
+          <div class="pf">
+            <span class="pfi"><i class="fa-solid fa-house"></i> Casa en venta</span>
+          </div>
+          <div class="pfoot">
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20Necochea%2C%20Tandil.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bcq" target="_blank"><i class="fa-solid fa-comment"></i> Consultar</a>
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20la%20casa%20en%20Necochea%2C%20Tandil.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bw" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7: Chacabuco 1030 - Duplex -->
+      <div class="pc" data-type="depto">
+        <div class="piw">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&auto=format&fit=crop" alt="Duplex Chacabuco 1030">
+          <span class="pbadge bd">Duplex</span>
+        </div>
+        <div class="pb">
+          <div class="pty">Departamento / Duplex</div>
+          <h3 class="ptit">Duplex Categoría en Chacabuco</h3>
+          <p class="pad"><i class="fa-solid fa-location-dot"></i> Chacabuco 1030, Tandil</p>
+          <p class="pdesc">2 dormitorios (suite con vestidor y baño en suite), living-comedor amplio y luminoso, cocina moderna, ventanas DVH, calefacción central, garaje, piscina y SUM.</p>
+          <div class="pf">
+            <span class="pfi"><i class="fa-solid fa-bed"></i> 2 dorm.</span>
+            <span class="pfi"><i class="fa-solid fa-bath"></i> 2 baños</span>
+            <span class="pfi"><i class="fa-solid fa-water-ladder"></i> Piscina</span>
+            <span class="pfi"><i class="fa-solid fa-car"></i> Garaje</span>
+          </div>
+          <div class="pfoot">
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20el%20duplex%20en%20Chacabuco%201030.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bcq" target="_blank"><i class="fa-solid fa-comment"></i> Consultar</a>
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20el%20duplex%20en%20Chacabuco%201030.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bw" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8: Lote Barrio Los Olivos -->
+      <div class="pc" data-type="lote">
+        <div class="piw">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop" alt="Lote Los Olivos">
+          <span class="pbadge bl">Lote</span>
+        </div>
+        <div class="pb">
+          <div class="pty">Lote en Venta</div>
+          <h3 class="ptit">Lote en Barrio Los Olivos</h3>
+          <p class="pad"><i class="fa-solid fa-location-dot"></i> Barrio Los Olivos, Tandil</p>
+          <p class="pdesc">Excelente lote en Barrio Los Olivos. Todos los servicios disponibles. Ideal para construir tu hogar en un entorno natural y tranquilo.</p>
+          <div class="pf">
+            <span class="pfi"><i class="fa-solid fa-tree"></i> Los Olivos</span>
+            <span class="pfi"><i class="fa-solid fa-bolt"></i> Todos los servicios</span>
+          </div>
+          <div class="pfoot">
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20el%20lote%20en%20Barrio%20Los%20Olivos.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bcq" target="_blank"><i class="fa-solid fa-comment"></i> Consultar</a>
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20el%20lote%20en%20Barrio%20Los%20Olivos.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bw" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9: Lote Caseros 3226 -->
+      <div class="pc" data-type="lote">
+        <div class="piw">
+          <img src="https://images.unsplash.com/photo-1625517860751-d6f33b4f62d3?w=600&auto=format&fit=crop" alt="Lote Barrio Graduados">
+          <span class="pbadge bl">Lote</span>
+        </div>
+        <div class="pb">
+          <div class="pty">Lote en Venta</div>
+          <h3 class="ptit">Lote en Barrio Graduados</h3>
+          <p class="pad"><i class="fa-solid fa-location-dot"></i> Caseros 3226, Barrio Graduados, Tandil</p>
+          <p class="pdesc">Lote 16×28 m (471 m²) con todos los servicios: luz, gas, agua y cloacas. Listo para construir en uno de los barrios más elegidos de Tandil.</p>
+          <div class="pf">
+            <span class="pfi"><i class="fa-solid fa-ruler-combined"></i> 471 m²</span>
+            <span class="pfi"><i class="fa-solid fa-bolt"></i> Todos los servicios</span>
+          </div>
+          <div class="pfoot">
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20el%20lote%20en%20Caseros%203226%2C%20Barrio%20Graduados.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bcq" target="_blank"><i class="fa-solid fa-comment"></i> Consultar</a>
+            <a href="https://wa.me/5492976230342?text=Hola%21%20Me%20interesa%20el%20lote%20en%20Caseros%203226%2C%20Barrio%20Graduados.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" class="bw" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /pg -->
+
+    <div style="text-align:center;margin-top:44px">
+      <a href="https://www.casasdehoy.com.ar/venta-y-alquiler-en-tandil.php?id_i=197" target="_blank" class="bp" style="display:inline-flex;align-items:center;gap:8px">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver todas las propiedades en Casas de Hoy
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros" class="about">
+  <div class="si2">
+    <div class="ag">
+      <div class="aiw">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=700&auto=format&fit=crop" alt="Noriega Propiedades">
+        <div class="abf">
+          <div class="num">+10</div>
+          <div class="txt">Años de confianza</div>
+        </div>
+      </div>
+      <div class="at">
+        <div class="sh" style="text-align:left;margin-bottom:24px">
+          <div class="sb">Quiénes somos</div>
+          <h2 class="st">Experiencia y confianza en el mercado inmobiliario de Tandil</h2>
+          <div class="dv" style="margin:16px 0 0"></div>
+        </div>
+        <p style="color:var(--textl);line-height:1.8;margin-bottom:12px">
+          En <strong>Noriega Propiedades</strong> te ayudamos a encontrar o vender tu propiedad con el respaldo de años de experiencia en el mercado inmobiliario de Tandil y la región serrana de Buenos Aires.
+        </p>
+        <p style="color:var(--textl);line-height:1.8">
+          Trabajamos con dedicación y transparencia para que cada operación sea un proceso claro, seguro y satisfactorio para todas las partes.
+        </p>
+        <div class="afs">
+          <div class="af">
+            <div class="afi"><i class="fa-solid fa-handshake"></i></div>
+            <div class="aft">
+              <h4>Asesoramiento integral</h4>
+              <p>Te acompañamos en cada paso: búsqueda, visitas, negociación y escrituración.</p>
+            </div>
+          </div>
+          <div class="af">
+            <div class="afi"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="aft">
+              <h4>Operaciones seguras</h4>
+              <p>Verificamos toda la documentación legal para que tu inversión esté protegida.</p>
+            </div>
+          </div>
+          <div class="af">
+            <div class="afi"><i class="fa-solid fa-map-location-dot"></i></div>
+            <div class="aft">
+              <h4>Conocimiento local</h4>
+              <p>Conocemos cada barrio de Tandil para darte el mejor asesoramiento de precio y ubicación.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="contact">
+  <div class="si2">
+    <div class="sh">
+      <div class="sb" style="color:var(--gold-l)">Hablemos</div>
+      <h2 class="st">Contactanos</h2>
+      <p class="ss">Estamos para ayudarte. Escribinos o llamanos y te respondemos a la brevedad.</p>
+      <div class="dv"></div>
+    </div>
+    <div class="cg">
+      <div class="ci">
+        <div class="cit">
+          <div class="cion"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h4>Dirección</h4>
+            <p>Constitución 636<br>C7000 Tandil, Buenos Aires</p>
+          </div>
+        </div>
+        <div class="cit">
+          <div class="cion"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/5492976230342" target="_blank">297 623-0342</a>
+          </div>
+        </div>
+        <div class="cit">
+          <div class="cion"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:noriegamateo213@gmail.com">noriegamateo213@gmail.com</a>
+          </div>
+        </div>
+        <div class="cit">
+          <div class="cion"><i class="fa-solid fa-share-nodes"></i></div>
+          <div>
+            <h4>Redes Sociales</h4>
+            <div class="sl2">
+              <a href="https://instagram.com/noriega.inmobiliaria" target="_blank" title="@noriega.inmobiliaria"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.facebook.com/people/Fabio-Noriega-Propiedades" target="_blank" title="Fabio Noriega Propiedades"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://wa.me/5492976230342" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cf">
+        <h3>Envianos tu consulta</h3>
+        <form onsubmit="handleForm(event)">
+          <div class="fr">
+            <div class="fg">
+              <label>Nombre</label>
+              <input type="text" id="fn" placeholder="Tu nombre" required>
+            </div>
+            <div class="fg">
+              <label>Teléfono</label>
+              <input type="tel" id="ft" placeholder="Tu teléfono">
+            </div>
+          </div>
+          <div class="fg">
+            <label>Email</label>
+            <input type="email" id="fe" placeholder="tu@email.com" required>
+          </div>
+          <div class="fg">
+            <label>Interés</label>
+            <select id="fi">
+              <option value="">Seleccioná una opción</option>
+              <option>Comprar una propiedad</option>
+              <option>Vender mi propiedad</option>
+              <option>Alquilar una propiedad</option>
+              <option>Información general</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Mensaje</label>
+            <textarea id="fm" placeholder="Contanos en qué podemos ayudarte..." required></textarea>
+          </div>
+          <button type="submit" class="bsub"><i class="fa-solid fa-paper-plane"></i> Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fi">
+    <span>© 2024 Noriega Propiedades · Tandil, Buenos Aires</span>
+    <span>Constitución 636, C7000 Tandil · <a href="tel:+5492976230342">297 623-0342</a></span>
+    <span>
+      <a href="https://instagram.com/noriega.inmobiliaria" target="_blank">Instagram</a> ·
+      <a href="https://www.facebook.com/people/Fabio-Noriega-Propiedades" target="_blank">Facebook</a>
+    </span>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/5492976230342?text=Hola%21%20Me%20comunico%20desde%20su%20sitio%20web.%20%C2%BFPueden%20ayudarme%3F" class="wf" target="_blank" title="Chateá por WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script>
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('open')}
+
+function filterProps(type,btn){
+  document.querySelectorAll('.ftab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.pc').forEach(c=>{
+    c.classList.toggle('hidden', type!=='all' && c.dataset.type!==type);
+  });
+}
+
+function handleForm(e){
+  e.preventDefault();
+  const n=document.getElementById('fn').value;
+  const t=document.getElementById('ft').value;
+  const em=document.getElementById('fe').value;
+  const i=document.getElementById('fi').value;
+  const m=document.getElementById('fm').value;
+  const txt=encodeURIComponent(`Hola Noriega Propiedades!\n\nNombre: ${n}\nTeléfono: ${t}\nEmail: ${em}\nInterés: ${i}\n\nMensaje: ${m}`);
+  window.open(`https://wa.me/5492976230342?text=${txt}`,'_blank');
+}
+
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',function(e){
+    const t=document.querySelector(this.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});document.getElementById('navLinks').classList.remove('open')}
+  });
+});
+</script>
+</body>
+</html>
